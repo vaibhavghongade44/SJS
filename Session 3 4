@@ -1,0 +1,371 @@
+  Day 3:-
+========
+
+
+
+Note:- 
+
+If java package is in white color means java package is empty .
+We can create n numberof package in java project.
+We can create n number of classes in single java package .
+
+Anything in eclipse , We can see in purple color will be considered as java keyword.
+
+Each java keyword will have all character in lowercase.
+
+
+In java ,each and every class will come under certain package .
+
+Java program cannot execute without  main method.
+Main methodis manadatory for java program execution.
+Java program execute from top to bottom order.
+We can create n number of classes.
+
+
+package javaPackage;
+
+public class FirstJavaProgram {
+
+	public static void ThalaMethod() {
+	
+	}
+	
+	public static void pannerMethod() {
+	
+	}
+	
+}
+
+
+
+----xxxx-----
+
+
+
+
+package javaPackage;
+
+public class FirstJavaProgram {
+
+	public static void main(String[] args) {
+	
+		System.out.println ("Vaibhav");
+		
+		}
+
+	public static void ThalaMethod() {
+	
+	}
+	
+	public static void pannerMethod() {
+	
+	}
+	
+}
+
+	
+	-----------xxxx-----
+	
+	
+	
+		  Session 4:-
+		==========
+		
+		
+Java:-
+
+
+Downloading and Installing Java - Done 
+
+Downloading Eclipse - Done 
+Java Feature  Platform independent , Object Oriented 
+
+Object is a Super class in Java 
+For each java file there  will be .java extension 
+
+
+
+Object Class
+
+FirstJavaProgram.java 
+System.class
+String.class
+etc..
+
+
+
+package javaPackage;
+
+public class FirstJavaProgram {
+
+			//Double Slash is used to comment a line 
+			//shortcut to write  a main method - Type 'ma' inside class body 
+			//Press ctrl + space from keyboard 
+			Public static void main (String[] args) {
+				//Shortcut to write System.out.println();
+				//Type 'syso' inside method body and ctrl + space
+				System.out.println("Vaibhav");	//Vaibhav 
+				System.out.printLn("King");		//King 
+				}
+}
+
+		Output :-   Vaibhav 
+						King 
+						
+
+
+
+package javaPackage;
+
+public class FirstJavaProgram {
+
+			//Double Slash is used to comment a line 
+			//shortcut to write  a main method - Type 'ma' inside class body 
+			//Press ctrl + space from keyboard 
+			Public static void main (String[] args) {
+				//Shortcut to write System.out.println();
+				//Type 'syso' inside method body and ctrl + space
+				System.out.print("Vaibhav");	//Vaibhav 
+				System.out.printLn("King");		//King 
+				System.out.printLn("Clash");		//Clash
+				}
+}
+
+
+Output will be  :-  VaibhavKing 
+						  Clash 
+						  
+
+
+
+
+-----xxxx-----
+
+						  
+package javaPackage;
+
+public class FirstJavaProgram {
+
+			//Double Slash is used to comment a line 
+			//shortcut to write  a main method - Type 'ma' inside class body 
+			//Press ctrl + space from keyboard 
+			Public static void main (String[] args) {
+				//Shortcut to write System.out.println();
+				//Type 'syso' inside method body and ctrl + space
+				System.out.print("Vaibhav");	//Vaibhav 
+				System.out.printLn("King");		//King 
+				System.out.printLn("Clash");		//Clash
+				}
+				
+				
+				//user defined method
+			Public static void aMethod () {
+				System.out.Println("Hello World");
+				
+}
+
+
+Output will be  :-  VaibhavKing 
+						  Clash 
+		
+		Only this output shows Hello world not shown 
+		
+		
+		
+		
+		
+		
+		-----xxxx-----
+		
+		
+		
+		package javaPackage;
+
+public class FirstJavaProgram {
+
+			//Double Slash is used to comment a line 
+			//shortcut to write  a main method - Type 'ma' inside class body 
+			//Press ctrl + space from keyboard 
+			Public static void main (String[] args) {
+				//Shortcut to write System.out.println();
+				//Type 'syso' inside method body and ctrl + space
+				System.out.print("Vaibhav");	//Vaibhav 
+				System.out.printLn("King");		//King 
+				System.out.printLn("Clash");		//Clash
+				aMethod();
+				bMethod ();
+				
+				}
+				
+				
+				//user defined method
+			Public static void aMethod () {
+				System.out.Println("Hello World");
+			}
+				//user defined method
+			Public static void bMethod () {
+				System.out.Println("Hello World A");
+				
+			}
+				
+}
+
+		
+		Output will return as :- 
+		
+		
+		Vaibhavking 
+		Claash 
+		Hello World
+		Hello World A
+		
+		
+		
+		
+---xxxx-----
+
+Note:- 
+
+We can create n number of methods inside class body
+Java program only execute main methd ,if you want to execute user defined methods ,you need to call that user defined methods inside main method 
+
+
+------xxxx-----
+
+
+
+
+
+datatypes in JAVA :-
+
+
+Primitive :- Byte Char Sort int long float double boolean (8)
+Non-Primitive :- String array Interface Enum (4)
+
+
+Java variables:-
+
+Syntax:-
+
+datatypes variablename =variablevalue;
+
+int a=5;
+
+TYPES OF VARIABLE :-
+
+Local Variable 
+Global Variable 
+
+
+package javaPackage;
+
+public class Vaibhav;
+
+	int b=50;  //global variable
+	
+	public static void main(String[] args) {
+	
+		int a=5; //local variable 
+		
+	}
+
+}
+
+
+
+package javaPackage;
+public class vaibhav2;
+
+	int a=10; //global variable
+	int b=20; //global variable 
+	
+	public static void main(String[] args) {
+		int a=5; //Local variable 
+		
+	}
+}
+
+
+----xxxx-----
+
+
+package javaaPackage;
+
+public class vaibhav;
+
+	int b=19;
+	int v=18;
+	
+	public static void main(String[] args) {
+		int a=5 ;// local varibable 
+		}
+		
+	public static void vaibhavaa() {
+	
+		string str="Beko"; //local varibale 
+		
+	}
+	
+}
+
+
+
+
+----xxxx-----
+
+
+package Javapackage;
+
+public class vaibhav;
+
+	int b=19; 
+	int c=17;
+	//above are the global variable 
+	
+	public static void main(String[] srgs) {
+	
+		int g=10;
+		int y=9;
+		char c='k';
+		//local variable 
+		
+		}
+		
+		public static void aMethod() {
+			String str="Vaibhavvvv" ;
+		}
+		//above variable are local variable
+		
+}
+
+
+
+---xxxx-----
+
+
+package Javapackage;
+
+public class vaibhav;
+
+	int b=19; 
+	int c=17;
+	//above are the global variable 
+	
+	public static void main(String[] srgs) {
+	
+		int g=10;
+		int y=9;
+		char c='k';
+		Sytem.out.println(a);  //It willl print a 
+		Sytem.out.println(c);  //It will print k
+		//local variable 
+		
+		}
+		
+		public static void aMethod() {
+			String str="Vaibhavvvv" ;
+			Sytem.out.println(str);
+		}
+		//above variable are local variable
+		
+}
